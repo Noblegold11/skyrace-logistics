@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skyrace Aviation | Global Logistics Executive</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="top-ticker">
+        <div class="ticker-content">
+            <span>LIVE RATES: USD/NGN ₦1,450</span>
+            <span>GBP/NGN ₦1,820</span>
+            <span>CNY/NGN ₦210</span>
+            <span>MMIA CARGO STATUS: OPEN</span>
+        </div>
+    </div>
+
+    <header class="navbar">
+        <div class="logo">SKYRACE<span class="dot">.</span></div>
+        <div class="nav-links">
+            <a href="#services">Services</a>
+            <a href="#portal" class="nav-cta">Client Portal</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="badge">ESTABLISHED LOGISTICS PARTNER</div>
+            <h1>The Gold Standard in <br><span class="gradient">Global Forwarding.</span></h1>
+            <p>Direct clearing at NAHCO Complex. We bridge the gap between global suppliers and the Nigerian market with unmatched speed.</p>
+        </div>
+    </section>
+
+    <section id="services" class="services-grid">
+        <div class="service-card">
+            <div class="icon">✈️</div>
+            <h4>Air Freight</h4>
+            <p>Priority cargo from UK, USA, & China with 3-5 day delivery windows.</p>
+        </div>
+        <div class="service-card">
+            <div class="icon">🛡️</div>
+            <h4>Clearing</h4>
+            <p>Expert customs brokerage at MMIA to ensure zero demurrage.</p>
+        </div>
+        <div class="service-card">
+            <div class="icon">🛒</div>
+            <h4>Procurement</h4>
+            <p>Secure purchasing from Amazon, Alibaba, and eBay on your behalf.</p>
+        </div>
+    </section>
+
+    <section id="portal" class="main-portal">
+        <div class="portal-grid">
+            <div class="premium-card">
+                <div class="card-header">
+                    <h3>Tracking Dashboard</h3>
+                    <span class="live-pulse"></span>
+                </div>
+                <div class="input-wrapper">
+                    <input type="text" id="trackInput" placeholder="Enter Waybill Number">
+                    <button onclick="trackShipment()">View Status</button>
+                </div>
+                <div id="trackingResult" class="tracking-display">
+                    </div>
+            </div>
+
+            <div class="premium-card">
+                <div class="card-header">
+                    <h3>Rate Estimator</h3>
+                </div>
+                <div class="input-wrapper">
+                    <select id="origin">
+                        <option value="5.5">USA to Lagos ($5.50/kg)</option>
+                        <option value="4.8">UK to Lagos (£4.80/kg)</option>
+                        <option value="4.0">China to Lagos ($4.00/kg)</option>
+                    </select>
+                    <input type="number" id="weight" placeholder="Weight (KG)">
+                    <button onclick="calculateCost()" class="alt-btn">Get Estimate</button>
+                </div>
+                <div id="result" class="res-box"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pay-section">
+        <div class="premium-card center">
+            <h3>Terminal Payment Portal</h3>
+            <p>Securely settle waybill fees using Paystack's encrypted gateway.</p>
+            <div class="pay-form">
+                <input type="number" id="payAmount" placeholder="Enter Amount (₦)">
+                <button onclick="payWithPaystack()" class="pay-btn">Initialize Payment</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="premium-footer">
+        <div class="f-inner">
+            <div class="f-brand">
+                <h2>SKYRACE</h2>
+                <p>NAHCO Cargo Complex, Lagos, Nigeria.</p>
+            </div>
+            <div class="f-socials">
+                <<a href="https://api.whatsapp.com/send?phone=2348029195369&text=Hello%20Skyrace%20Logistics,%20I%20want%20to%20book%20a%20shipment." target="_blank" class="nav-cta">
+    WhatsApp Us
+</a>
+            </div>
+        </div>
+        <div class="legal">
+            &copy; 2026 Skyrace Aviation Logistics. Licensed Customs Agents.
+        </div>
+    </footer>
+
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
